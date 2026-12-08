@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si utiliza este software, por favor cite esta referencia."
+title: "SPARQL2FlinkHDT: Extensión de SPARQL2Flink con soporte para HDT"
+type: software
+authors:
+  - family-names: "Matituy-Manchabajoy"
+    given-names: "José Henrry"
+    orcid: "https://orcid.org/0009-0004-5908-5544"
+repository-code: "https://github.com/HenrryMatituy/sparql2flink-hdt"
+keywords:
+  - RDF
+  - SPARQL
+  - HDT
+  - Apache Flink
+  - Distributed processing
+  - Semantic Web
